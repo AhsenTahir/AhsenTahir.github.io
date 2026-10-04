@@ -44,12 +44,11 @@ the practical way to do it.
 `publications.html` (full list), and `cv.html` (CV list). They will silently drift
 apart if you forget one. Check all three whenever a paper lands.
 
-**CV PDF:** the download button on `cv.html` serves `files/AhsenTahirCV.pdf`,
-which is compiled from the LaTeX source in `~/Desktop/coding/ahsen-cv/` (build
-with `tectonic AhsenTahirCV.tex`). When the CV changes, recompile and copy the
-fresh PDF over, or the download drifts out of sync with the page. (`cv.html`
-also has a print stylesheet, so Cmd-P still produces a usable PDF of the page
-itself.)
+**CV PDF:** the download button on `cv.html` serves the latest shared Google
+Drive file directly from `https://drive.google.com/file/d/11LjcjGNi-O1-M_6RovtDH_KGGep2vwYJ/view`
+using its direct-download URL. Keep that Drive file shared as "Anyone with the
+link" and replace the PDF there when the resume changes. (`cv.html` also has a
+print stylesheet, so Cmd-P still produces a usable PDF of the page itself.)
 
 ## Outstanding TODOs
 

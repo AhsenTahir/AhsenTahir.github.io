@@ -30,7 +30,7 @@
   <aside class="sidebar">
     <img class="avatar" src="images/profile.jpg" alt="Ahsen Tahir">
     <h2>Ahsen Tahir</h2>
-    <p class="bio">LLM post-training &middot; agentic AI &middot; AI safety</p>
+    <p class="bio">LLM post-training &middot; Agentic AI &middot; AI for software engineering &middot; AI safety</p>
     <ul class="sidebar-links">
       <li><span class="ico"><svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M8 0a5 5 0 0 0-5 5c0 3.6 5 11 5 11s5-7.4 5-11a5 5 0 0 0-5-5zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg></span><span>Fredericton, NB, Canada</span></li>
       <li><span class="ico"><svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M8 0 1 3.2v1.3h14V3.2L8 0zM2.4 5.8v6H1v1.6h14v-1.6h-1.4v-6H12v6h-1.6v-6H8.8v6H7.2v-6H5.6v6H4v-6H2.4z"/></svg></span><span>University of New Brunswick</span></li>
@@ -95,11 +95,18 @@
     </div>
 
     <div class="pub">
-      <span class="pub-title">When Agents Architect: Design-Level Security Anti-Patterns in LLM-Generated Microservice Systems</span>
+      <span class="pub-title">Detecting Design-Level Security Anti-Patterns in LLM-Generated Microservices</span>
       <span class="pub-authors"><span class="me">Ahsen Tahir</span>, Francis Palma, Shazil Khan</span>
-      <span class="pub-venue">In progress · University of New Brunswick</span>
-      <p class="pub-excerpt">Work on LLM-generated code security measures line-level weaknesses such as CWEs inside single functions. Agentic tools now emit whole multi-service systems, so we ask whether those systems carry <em>design-level</em> security anti-patterns: flaws committed when the architecture is decided, not when a line is written.</p>
-      <p class="pub-excerpt">We operationalize a catalog of anti-patterns from the microservice security-smells literature and build an agentic detector that indexes a repository, reconstructs its structural views, and returns a three-valued verdict per anti-pattern. The contribution is the unit of analysis (design patterns, not lines) and an agentic method where static analysis misses the class entirely.</p>
+      <span class="pub-venue">Ongoing · University of New Brunswick</span>
+      <p class="pub-excerpt">LLM-generated code security is often evaluated at the level of line-level weaknesses such as CWEs inside individual functions. Our project asks a different question: do coding agents introduce <em>design-level</em> security anti-patterns when they generate whole microservice systems?</p>
+      <p class="pub-excerpt">We first build a literature-grounded catalog of nine microservice security anti-patterns, each with explicit detection criteria and not-applicable conditions. We then build an agentic detector that packs and analyzes a repository, generates an architecture diagram, reconstructs service inventory, inter-service communication graph, deployment topology and auth/authz surfaces, and returns a present / absent / not-applicable verdict with evidence and rationale for each anti-pattern.</p>
+      <p class="pub-excerpt">Validation is ongoing on 20 developer-built repositories using two independent human raters, with a third reviewer adjudicating disagreements. This human-validated set is the benchmark for testing the detector itself across coding agents including Claude, OpenAI Codex, Google Antigravity CLI and Microsoft Copilot. Next, we will generate new microservice repositories with these agents and use the validated pipeline to study whether LLM-generated architectures exhibit design-level security anti-patterns.</p>
+      <ul class="tags">
+        <li>Software security</li>
+        <li>LLM-generated code</li>
+        <li>Microservices</li>
+        <li>Agentic evaluation</li>
+      </ul>
     </div>
 
   </main>
