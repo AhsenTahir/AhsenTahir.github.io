@@ -394,6 +394,10 @@ a.pub-title:hover { color: var(--link); }
 .cv-entry ul { margin-top: 0.4rem; margin-bottom: 0; }
 .cv-entry li { font-size: 0.95rem; }
 
+/* bullet lists under a publication on the CV page */
+.pub > ul:not(.tags) { margin-top: 0.6rem; margin-bottom: 0; }
+.pub > ul:not(.tags) li { font-size: 0.95rem; }
+
 .btn {
   display: inline-block;
   border: 1px solid var(--rule-strong);
